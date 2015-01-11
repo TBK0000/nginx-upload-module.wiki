@@ -1,5 +1,5 @@
 ### Index
-* [upload_pass](####upload_pass)
+* [upload_pass](#upload_pass)
 * [upload_resumable](#upload_resumable)
 * [upload_store](#upload_store)
 * [upload_state_store](#upload_state_store)
@@ -29,7 +29,7 @@ File fields will be stripped and replaced by fields, containing necessary inform
 
 ***
 
-#### upload_resumable(#upload_resumable)
+#### upload_resumable
 **syntax:** upload_resumable \<on/off\>  
 **default:** off  
 **severity:** mandatory  
@@ -39,7 +39,7 @@ Enables resumable uploads.
 
 ***
 
-#### upload_store(#upload_store)
+#### upload_store
 **syntax:** upload_store \<directory\> [\<level 1\> [\<level 2\> ] ... ]  
 **default:** none  
 **severity:** mandatory  
@@ -50,7 +50,7 @@ The directory could be hashed. In this case all subdirectories should exist befo
 
 ***
 
-#### upload_state_store(#upload_state_store)
+#### upload_state_store
 **syntax:** upload_state_store \<directory\> [\<level 1\> [\<level 2\> ] ... ]  
 **default:** none  
 **severity:** optional  
@@ -60,7 +60,7 @@ Specifies a directory that will contain state files for resumable uploads. The d
 
 ***
 
-#### upload_store_access(#upload_store_access)
+#### upload_store_access
 **syntax:** upload_store_access \<mode\>  
 **default:** user:rw  
 **severity:** optional  
@@ -70,7 +70,7 @@ Specifies access mode which will be used to create output files.
 
 ***
 
-#### upload_set_form_field(#upload_set_form_field)
+#### upload_set_form_field
 **syntax:** upload_set_form_field \<name\> \<value\>  
 **default:** none  
 **severity:** optional  
@@ -94,7 +94,7 @@ These variables are valid only during processing of one part of original request
 
 ***
 
-#### upload_aggregate_form_field(#upload_aggregate_form_field)
+#### upload_aggregate_form_field
 **syntax:** upload_aggregate_form_field \<name\> \<value\>  
 **default:** none  
 **severity:** optional  
@@ -122,7 +122,7 @@ _**WARNING:**_ variables $upload_file_md5, $upload_file_md5_uc, $upload_file_sha
 
 ***
 
-#### upload_pass_form_field(#upload_pass_form_field)
+#### upload_pass_form_field
 **syntax:** upload_pass_form_field \<regex\>  
 **default:** none  
 **severity:** optional  
@@ -141,7 +141,7 @@ For PCRE-unaware environments:
 
 ***
 
-#### upload_cleanup(#upload_cleanup)
+#### upload_cleanup
 **syntax:** upload_cleanup \<HTTP status/range\> [\<HTTP status/range\>...]  
 **default:** none  
 **severity:** optional  
@@ -155,7 +155,7 @@ Specifies HTTP statuses after generation of which all file successfully uploaded
 
 ***
 
-#### upload_buffer_size(#upload_buffer_size)
+#### upload_buffer_size
 **syntax:** upload_buffer_size \<size\>  
 **default:** size of memory page in bytes  
 **severity:** optional  
@@ -165,7 +165,7 @@ Size in bytes of write buffer which will be used to accumulate file data and wri
 
 ***
 
-#### upload_max_part_header_len(#upload_max_part_header_len)
+#### upload_max_part_header_len
 **syntax:** upload_max_part_header_len \<size\>  
 **default:** 512  
 **severity:** optional  
@@ -175,7 +175,7 @@ Specifies maximal length of part header in bytes. Determines the size of the buf
 
 ***
 
-#### upload_max_file_size(#upload_max_file_size)
+#### upload_max_file_size
 **syntax:** upload_max_file_size \<size\>  
 **default:** off  
 **severity:** optional  
@@ -185,7 +185,7 @@ Specifies maximal size of the file. Files longer than the value of this directiv
 
 ***
 
-#### upload_limit_rate(#upload_limit_rate)
+#### upload_limit_rate
 **syntax:** upload_limit_rate \<rate\>  
 **default:** 0  
 **severity:** optional  
@@ -195,7 +195,7 @@ Specifies upload rate limit in bytes per second. Zero means rate is unlimited.
 
 ***
 
-#### upload_max_output_body_len(#upload_max_output_body_len)
+#### upload_max_output_body_len
 **syntax:** upload_max_output_body_len \<size\>  
 **default:** 100k  
 **severity:** optional  
@@ -205,7 +205,7 @@ Specifies maximal length of the output body. This prevents piling up of non-file
 
 ***
 
-#### upload_tame_arrays(#upload_tame_arrays)
+#### upload_tame_arrays
 **syntax:** upload_tame_arrays \<on/off\>  
 **default:** off  
 **severity:** optional  
@@ -215,7 +215,7 @@ Specifies whether square brackets in file field names must be dropped (required 
 
 ***
 
-#### upload_pass_args(#upload_pass_args)
+#### upload_pass_args
 **syntax:** upload_pass_args \<on/off\>  
 **default:** off  
 **severity:** optional  
