@@ -1,0 +1,1 @@
+nginx-upload-module is a [nginx](http://www.nginx.org/) web server module for handling file uploads using multipart/form-data encoding ([RFC 1867](http://www.ietf.org/rfc/rfc1867.txt)) and resumable uploads according to this protocol.
