@@ -18,7 +18,7 @@
 
 ***
 
-#### # upload_pass
+#### #upload_pass
 **syntax:** upload_pass \<location\>  
 **default:** none  
 **severity:** mandatory  
