@@ -1,5 +1,5 @@
 ### Index
-* [upload_pass](#upload_pass)
+* [upload_pass](####upload_pass)
 * [upload_resumable](#upload_resumable)
 * [upload_store](#upload_store)
 * [upload_state_store](#upload_state_store)
@@ -18,7 +18,7 @@
 
 ***
 
-#### #upload_pass
+#### upload_pass
 **syntax:** upload_pass \<location\>  
 **default:** none  
 **severity:** mandatory  
