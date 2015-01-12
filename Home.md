@@ -21,7 +21,7 @@ Requests with such methods could be processed in alternative location via error_
 # Installation
 First extract the downloaded source:
 
-   tar xvzf nginx_upload_module-2.2.0.tar.gz
+    tar xvzf nginx_upload_module-2.2.0.tar.gz
 
 then add the module to your Nginx ./configure commands:
 
