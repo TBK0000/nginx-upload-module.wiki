@@ -19,6 +19,13 @@ Requests with such methods could be processed in alternative location via error_
 **Source code:** http://github.com/TBK0000/nginx-upload-module/tree/master 
 
 # Installation
-After extracting, add the following option to your Nginx ./configure command:
+First extract the downloaded source:
 
-    --add-module=path/to/nginx-upload-module
+   tar xvzf nginx_upload_module-2.2.0.tar.gz
+
+then add the module to your Nginx ./configure commands:
+
+    cd <path to nginx sources>
+    ./configure --add-module=path/to/nginx-upload-module
+    make
+    make install
